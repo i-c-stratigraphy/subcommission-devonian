@@ -62,7 +62,7 @@ permalink: /officers
         Geological Survey of Canada<br />
         3303, 33rd st NW Calgary, T2L2A7 Canada<br />
         Tel: +1 403 463 3544<br />
-        E-mail: <a href="mailto:sofie.gouwy@rncan-rncan.gc.ca">sofie.gouwy@rncan-rncan.gc.ca</a>  
+        E-mail: <a href="mailto:sofie.gouwy@nrcan-rncan.gc.ca">sofie.gouwy@nrcan-rncan.gc.ca</a>  
     </p>
 </div>
 
